@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+ <Worksheet ss:Name="Products">
+  <Table>
+   <Row>
+    <Cell><Data ss:Type="String">Name</Data></Cell>
+    <Cell><Data ss:Type="String">Description</Data></Cell>
+    <Cell><Data ss:Type="String">Price</Data></Cell>
+    <Cell><Data ss:Type="String">Quantity</Data></Cell>
+    <Cell><Data ss:Type="String">Category</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Wireless Mouse</Data></Cell>
+    <Cell><Data ss:Type="String">Ergonomic wireless mouse with USB receiver</Data></Cell>
+    <Cell><Data ss:Type="Number">25.99</Data></Cell>
+    <Cell><Data ss:Type="Number">150</Data></Cell>
+    <Cell><Data ss:Type="String">Electronics</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Mechanical Keyboard</Data></Cell>
+    <Cell><Data ss:Type="String">RGB backlit mechanical keyboard</Data></Cell>
+    <Cell><Data ss:Type="Number">79.50</Data></Cell>
+    <Cell><Data ss:Type="Number">85</Data></Cell>
+    <Cell><Data ss:Type="String">Electronics</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">USB-C Hub</Data></Cell>
+    <Cell><Data ss:Type="String">7-in-1 USB-C multiport adapter</Data></Cell>
+    <Cell><Data ss:Type="Number">45.00</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="String">Accessories</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Monitor Stand</Data></Cell>
+    <Cell><Data ss:Type="String">Adjustable aluminum monitor riser</Data></Cell>
+    <Cell><Data ss:Type="Number">34.99</Data></Cell>
+    <Cell><Data ss:Type="Number">120</Data></Cell>
+    <Cell><Data ss:Type="String">Furniture</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Webcam HD</Data></Cell>
+    <Cell><Data ss:Type="String">1080p HD webcam with microphone</Data></Cell>
+    <Cell><Data ss:Type="Number">55.00</Data></Cell>
+    <Cell><Data ss:Type="Number">95</Data></Cell>
+    <Cell><Data ss:Type="String">Electronics</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Desk Lamp</Data></Cell>
+    <Cell><Data ss:Type="String">LED desk lamp with adjustable brightness</Data></Cell>
+    <Cell><Data ss:Type="Number">29.99</Data></Cell>
+    <Cell><Data ss:Type="Number">180</Data></Cell>
+    <Cell><Data ss:Type="String">Furniture</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Mouse Pad XL</Data></Cell>
+    <Cell><Data ss:Type="String">Extended gaming mouse pad 900x400mm</Data></Cell>
+    <Cell><Data ss:Type="Number">19.99</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="String">Accessories</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Laptop Bag</Data></Cell>
+    <Cell><Data ss:Type="String">15.6 inch waterproof laptop backpack</Data></Cell>
+    <Cell><Data ss:Type="Number">42.50</Data></Cell>
+    <Cell><Data ss:Type="Number">110</Data></Cell>
+    <Cell><Data ss:Type="String">Accessories</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Bluetooth Speaker</Data></Cell>
+    <Cell><Data ss:Type="String">Portable Bluetooth 5.0 speaker</Data></Cell>
+    <Cell><Data ss:Type="Number">38.75</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="String">Electronics</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Standing Desk Mat</Data></Cell>
+    <Cell><Data ss:Type="String">Anti-fatigue comfort floor mat</Data></Cell>
+    <Cell><Data ss:Type="Number">49.99</Data></Cell>
+    <Cell><Data ss:Type="Number">75</Data></Cell>
+    <Cell><Data ss:Type="String">Furniture</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>
